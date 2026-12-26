@@ -281,7 +281,7 @@ body::before{background:#134536}
 .sync[data-s="hata"],.sync[data-s="yetki"],.sync[data-s="yok"],.sync[data-s="cevrimdisi"]{--sc:#ff8b7d}.sync[data-s="tamam"]{--sc:#74e6a4}
 .hbtns{gap:7px;justify-content:flex-start}
 .top .hb{border:0;background:rgba(255,255,255,.15);color:#fff;border-radius:999px;padding:9px 14px;font-size:14px}.top .hb:hover{background:rgba(255,255,255,.24)}
-.top .hb.paylasBtn,.top #btnTema{width:38px;height:38px;padding:0;display:grid;place-items:center}.top .hb.paylasBtn{margin-left:auto}
+.top .hb.paylasBtn,.top #btnTema,.top #btnMenu{width:38px;height:38px;padding:0;display:grid;place-items:center}.top .hb.paylasBtn{margin-left:auto}
 #btnTema{font-size:0!important;position:relative}#btnTema::before{content:"";position:absolute;inset:0;margin:auto;width:17px;height:17px;background:currentColor;-webkit-mask:url('data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22black%22 stroke-width=%221.9%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Cpath d=%22M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z%22/%3E%3C/svg%3E') center/contain no-repeat;mask:url('data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22black%22 stroke-width=%221.9%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Cpath d=%22M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z%22/%3E%3C/svg%3E') center/contain no-repeat}
 :root[data-theme="dark"] #btnTema{font-size:0!important;position:relative}:root[data-theme="dark"] #btnTema::before{content:"";position:absolute;inset:0;margin:auto;width:18px;height:18px;background:currentColor;-webkit-mask:url('data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22black%22 stroke-width=%221.9%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Ccircle cx=%2212%22 cy=%2212%22 r=%224%22/%3E%3Cpath d=%22M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4%22/%3E%3C/svg%3E') center/contain no-repeat;mask:url('data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22black%22 stroke-width=%221.9%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Ccircle cx=%2212%22 cy=%2212%22 r=%224%22/%3E%3Cpath d=%22M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4%22/%3E%3C/svg%3E') center/contain no-repeat}
 .okulbar{padding-bottom:0}.okulbar:empty{display:none}
@@ -315,6 +315,12 @@ input,select,textarea{border:0;border-radius:14px;padding:12px 14px;font-size:17
 .seg button{border:0;background:var(--sunk);border-radius:999px;padding:10px 15px}.tg .tchips label,.tchips label{border-radius:14px}
 .toast{border-radius:999px;padding:13px 20px}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) #btnTema::before{-webkit-mask-image:url('data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22black%22 stroke-width=%221.9%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Ccircle cx=%2212%22 cy=%2212%22 r=%224%22/%3E%3Cpath d=%22M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4%22/%3E%3C/svg%3E');mask-image:url('data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22black%22 stroke-width=%221.9%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Ccircle cx=%2212%22 cy=%2212%22 r=%224%22/%3E%3Cpath d=%22M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4%22/%3E%3C/svg%3E')}}
+/* Başlık tek satır; ikincil işler menüde */
+.brand,.hbtns{flex-wrap:nowrap}.hbtns{flex:none}.logo{min-width:0}
+@media (max-width:420px){.hbtns{flex:none;gap:6px}.logo h1,.logo h1 span{font-size:23px;letter-spacing:-.7px}}
+@media (max-width:374px){.logo h1,.logo h1 span{font-size:19px}}
+.menu{display:grid;gap:10px;margin-top:6px}.menu button{display:flex;align-items:center;gap:14px;width:100%;border:0;border-radius:18px;padding:15px 16px;background:var(--sunk);color:var(--ink);text-align:left;font:inherit;cursor:pointer}
+.menu svg{flex:none;color:var(--accent)}.menu b{display:block;font-size:17px}.menu small{font-size:14px;opacity:.72}
 </style>
 </head>
 <body>
@@ -322,13 +328,11 @@ input,select,textarea{border:0;border-radius:14px;padding:12px 14px;font-size:17
 <header class="top">
   <div class="top-in">
     <div class="brand">
-      <div class="logo"><i aria-hidden="true"></i><h1>Yegitek <span>Takip</span></h1><small class="ver" title="Sürüm">v1.24</small><button class="sync" id="sync" type="button" data-s="yok"><span>Bağlan</span></button></div>
+      <div class="logo"><i aria-hidden="true"></i><h1>Yegitek <span>Takip</span></h1><small class="ver" title="Sürüm">v1.24.1</small><button class="sync" id="sync" type="button" data-s="yok"><span>Bağlan</span></button></div>
       <div class="hbtns">
-        <button class="hb" id="btnListe" type="button">Liste al</button>
-        <button class="hb" id="btnOkullar" type="button">Okullar</button>
-        <button class="hb" id="btnAyar" type="button">Ayarlar</button>
         <button class="hb paylasBtn" type="button"></button>
         <button class="hb" id="btnTema" type="button"></button>
+        <button class="hb" id="btnMenu" type="button" title="Menü" aria-label="Menü" aria-haspopup="dialog"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="18" height="18"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
       </div>
     </div>
     <div class="okulbar" id="okulBar" role="group" aria-label="Okul seç"></div>
@@ -799,7 +803,7 @@ function render(){
   const v=$("#view");
   if(!S.loaded.okullar){v.innerHTML="";return}
   if(!D.token&&!S.okullar.length){v.innerHTML=emptyBox("GitHub'a bağlan","Kayıtlar özel <b class=\"mono\">"+esc(GH.repo)+"</b> reposunda duruyor. Görmek ve kaydetmek için erişim anahtarını gir.")+`<div style="display:flex;justify-content:center;margin-top:12px"><button class="btn pri" type="button" id="ilkBag">Bağlan</button></div>`;return}
-  if(!S.okullar.length){v.innerHTML=emptyBox("Önce okullarını ekle","Üstteki “Okullar” düğmesiyle sorumlu olduğun okulları gir. Sonra tahta ve iş eklemeye başlayabilirsin.")+`<div style="display:flex;justify-content:center;margin-top:12px"><button class="btn pri" type="button" id="ilkOkul">Okulları gir</button></div>`;return}
+  if(!S.okullar.length){v.innerHTML=emptyBox("Önce okullarını ekle","Üstteki menüden “Okullar”ı açıp sorumlu olduğun okulları gir. Sonra tahta ve iş eklemeye başlayabilirsin.")+`<div style="display:flex;justify-content:center;margin-top:12px"><button class="btn pri" type="button" id="ilkOkul">Okulları gir</button></div>`;return}
   if(!S.okul){v.innerHTML=renderPicker();return}
   v.innerHTML=`<div class="stack">${S.tab==="ozet"?renderOzet():S.tab==="isler"?renderIsler():S.tab==="yap"?renderYap():S.tab==="ariza"?renderAriza():renderTahtalar()}</div>`;
 }
@@ -1086,14 +1090,22 @@ function okulSheet(){
   });
 }
 
+/* Üst menü: liste, okullar ve ayarlar tek düğmede */
+function menuSheet(){
+  const ik=p=>`<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${p}</svg>`;
+  const L=[["liste","Liste al","WhatsApp ya da Excel için",'<path d="M9 6h11M9 12h11M9 18h11M4.5 6h.01M4.5 12h.01M4.5 18h.01"/>',listeSheet],
+    ["okullar","Okullar","Sorumlu olduğun okullar",'<path d="M3 10l9-5 9 5-9 5z"/><path d="M7 12.5V17c3 2 7 2 10 0v-4.5"/>',okulSheet],
+    ["ayar","Ayarlar","Yeni güncelleme ve imaj",'<path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/>',ayarSheet]];
+  openSheet(`<h3>Menü</h3><div class="menu">${L.map(([k,ad,alt,p])=>`<button type="button" data-m="${k}">${ik(p)}<span><b>${ad}</b><small>${alt}</small></span></button>`).join("")}</div>`,f=>{
+    L.forEach(([k,,,,ac])=>{f.querySelector(`[data-m="${k}"]`).onclick=()=>{closeSheet();ac()}})});
+}
+
 /* ---------- Events ---------- */
 function yapAc(){if(S.tab!=="yap")goTab("yap");todoSheet(null)}
 function goTab(t){S.tab=t;S.q="";$("#q").value="";LS.set("yt2_tab",t);render();window.scrollTo(0,0)}
 $("#tabbar").addEventListener("click",e=>{const b=e.target.closest("[data-tab]");if(b)goTab(b.dataset.tab)});
 $("#okulBar").addEventListener("click",e=>{if(e.target.closest("[data-degis]")){S.okul="";render();window.scrollTo(0,0)}});
-$("#btnOkullar").onclick=okulSheet;
-$("#btnAyar").onclick=ayarSheet;
-$("#btnListe").onclick=listeSheet;
+$("#btnMenu").onclick=menuSheet;
 $("#mPrev").onclick=()=>{S.ay=ayKaydir(S.ay,-1);render()};
 $("#mNext").onclick=()=>{const c=today().slice(0,7);if(S.ay<c){S.ay=ayKaydir(S.ay,1);render()}};
 $("#mLbl").onclick=()=>{S.ay=today().slice(0,7);render()};
